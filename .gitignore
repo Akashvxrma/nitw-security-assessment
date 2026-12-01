@@ -1,0 +1,30 @@
+# OS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Environment & local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor & IDE configs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+tmp/
+
+# Caches
+__pycache__/
+*.py[cod]
+.cache/
